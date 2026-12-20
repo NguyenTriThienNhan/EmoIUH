@@ -1,0 +1,14 @@
+# Versions recorded in the training notebooks
+torch==2.11.0
+timm==1.0.29
+open_clip_torch==3.3.0
+
+# Data processing, evaluation and reporting
+torchvision
+numpy
+pandas
+scikit-learn
+Pillow
+matplotlib>=3.6
+einops
+gdown

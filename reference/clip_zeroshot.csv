@@ -1,0 +1,3 @@
+model,dataset,test_accuracy_pct,test_macro_f1_pct
+CLIP zero-shot,RAF-DB,49.19,46.51
+CLIP zero-shot,FERPlus,43.77,38.19
