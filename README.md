@@ -14,8 +14,6 @@ Real-Time Facial Expression Recognition on Embedded Devices for Human–Robot In
    - [Quick Start](#quick-start)
    - [Individual Experiments](#individual-experiments)
    - [Custom Parameters](#custom-parameters)
-5. [Experiments Description](#experiments-description)
-6. [Results](#results)
 
 ---
 
@@ -107,22 +105,3 @@ python main.py --experiment apvit --data-dir ./data --output-dir ./results/run_0
 Use `python main.py --help` to list the available options.
 
 ---
-
-## Experiments Description
-
-Each model is trained and evaluated separately on RAF-DB and FERPlus. The experiments follow the order of Table 4.2 in the paper.
-
-1. [ResNet-18](experiment_1/experiment.ipynb) provides the convolutional baseline.
-2. [ViT-B/16](experiment_2/experiment.ipynb) classifies facial expressions using 16 × 16 image patches.
-3. [APViT](experiment_3/experiment.ipynb) uses attentive pooling to select facial features.
-4. [POSTER V2](experiment_4/experiment.ipynb) combines facial landmarks with image features.
-5. [CLIP-LoRA](experiment_5/experiment.ipynb) adapts the CLIP image encoder and includes a zero-shot evaluation.
-
----
-
-## Results
-
-Each experiment saves its metrics, checkpoints and figures in a separate subdirectory of `results/`. The reference results are available in the following files.
-
-- [Table 4.2 — Classification accuracy, Macro-F1, parameter counts and GMACs](reference/table_4_2.csv)
-- [Zero-shot CLIP results](reference/clip_zeroshot.csv)
